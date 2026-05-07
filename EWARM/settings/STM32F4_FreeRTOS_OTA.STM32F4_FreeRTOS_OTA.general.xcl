@@ -1,0 +1,15 @@
+"D:\IAR8.32\arm\bin\armproc.dll" 
+
+"D:\IAR8.32\arm\bin\armJET.dll" 
+
+"D:\TWJ_Projects\STM32F4_FreeRTOS_OTA\EWARM\STM32F4_FreeRTOS_OTA\Exe\STM32F4_FreeRTOS_OTA.out" 
+
+--plugin="D:\IAR8.32\arm\bin\armbat.dll" 
+
+--device_macro="D:\IAR8.32\arm\config\debugger\ST\STM32F4xx.dmac" 
+
+--flash_loader="D:\IAR8.32\arm\config\flashloader\ST\FlashSTM32F4xxx.board" 
+
+
+
+
